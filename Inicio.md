@@ -1,0 +1,1 @@
+Acá encontrarás toda la información sobre la versión 3.0
